@@ -5,7 +5,6 @@ A multi-output CNN+LSTM that classifies GPS receiver data as authentic or spoofe
 softmax outputs (one per channel), each with 4 classes.
 
 **Status:** The model trains and evaluates on PC.
-The firmware's embedded model does not match the exported `.tflite` file (see Known limitations).
 
 ## Project layout
 
