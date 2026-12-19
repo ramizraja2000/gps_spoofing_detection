@@ -4,7 +4,7 @@ A multi-output CNN+LSTM that classifies GPS receiver data as authentic or spoofe
 10-timestep window of 8 channels × 13 features = 104 inputs. The model produces 8 independent
 softmax outputs (one per channel), each with 4 classes.
 
-**Status:** The model trains and evaluates on PC.
+**Status:** The model is deployed to an ESP32 and runs the 140-window test set on device. Comparison with PC predictions is in progress.
 
 ## Project layout
 
