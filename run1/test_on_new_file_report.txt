@@ -1,0 +1,18 @@
+Accuracy: 0.961559
+
+              precision    recall  f1-score   support
+
+     Class 0       1.00      0.96      0.98    136013
+     Class 1       1.00      1.00      1.00      2500
+     Class 2       0.76      1.00      0.86     13653
+     Class 3       0.78      1.00      0.88      6000
+
+    accuracy                           0.96    158166
+   macro avg       0.88      0.99      0.93    158166
+weighted avg       0.97      0.96      0.96    158166
+
+Confusion matrix (rows=actual):
+[[129934      1   4397   1681]
+ [     0   2499      1      0]
+ [     0      0  13653      0]
+ [     0      0      0   6000]]
